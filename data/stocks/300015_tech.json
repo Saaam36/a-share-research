@@ -1,13 +1,13 @@
 {
   "ticker": "300015.SZ",
   "code": "300015",
-  "close": 8.95,
+  "close": 9.05,
   "high_52w": 12.47,
   "low_52w": 7.77,
-  "pct_from_52w_high": -28.2,
-  "pct_from_52w_low": 15.2,
+  "pct_from_52w_high": -27.4,
+  "pct_from_52w_low": 16.5,
   "pivot_high_60d": 9.18,
-  "pct_from_pivot": -2.5,
+  "pct_from_pivot": -1.4,
   "stage2_confirmed": false,
   "minervini_score": 1,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 19.7,
-  "fetched_at": "2026-11-20T16:25:41.581959",
-  "vol_ratio_5d_vs_50d": 1.19,
-  "vol_quality_up_vs_dn": 1.28
+  "rs_3m": 21.84,
+  "fetched_at": "2026-11-23T19:33:00.191328",
+  "vol_ratio_5d_vs_50d": 1.18,
+  "vol_quality_up_vs_dn": 1.24
 }
