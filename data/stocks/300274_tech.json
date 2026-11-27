@@ -1,13 +1,13 @@
 {
   "ticker": "300274.SZ",
   "code": "300274",
-  "close": 70.7,
-  "high_52w": 190.51,
+  "close": 77.26,
+  "high_52w": 190.09,
   "low_52w": 65.29,
-  "pct_from_52w_high": -62.9,
-  "pct_from_52w_low": 8.3,
-  "pivot_high_60d": 111.08,
-  "pct_from_pivot": -36.4,
+  "pct_from_52w_high": -59.4,
+  "pct_from_52w_low": 18.3,
+  "pivot_high_60d": 98.88,
+  "pct_from_pivot": -21.9,
   "stage2_confirmed": false,
   "minervini_score": 0,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -21.93,
-  "fetched_at": "2026-11-26T17:58:51.377353",
-  "vol_ratio_5d_vs_50d": 1.05,
-  "vol_quality_up_vs_dn": 1.25
+  "rs_3m": -19.75,
+  "fetched_at": "2026-11-27T17:43:42.952705",
+  "vol_ratio_5d_vs_50d": 1.17,
+  "vol_quality_up_vs_dn": 1.33
 }

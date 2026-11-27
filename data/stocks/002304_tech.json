@@ -1,13 +1,13 @@
 {
   "ticker": "002304.SZ",
   "code": "002304",
-  "close": 34.01,
-  "high_52w": 70.39,
+  "close": 34.82,
+  "high_52w": 69.88,
   "low_52w": 34.01,
-  "pct_from_52w_high": -51.7,
-  "pct_from_52w_low": 0.0,
+  "pct_from_52w_high": -50.2,
+  "pct_from_52w_low": 2.4,
   "pivot_high_60d": 39.89,
-  "pct_from_pivot": -14.7,
+  "pct_from_pivot": -12.7,
   "stage2_confirmed": false,
   "minervini_score": 0,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 3.14,
-  "fetched_at": "2026-11-26T17:58:51.398422",
-  "vol_ratio_5d_vs_50d": 0.93,
-  "vol_quality_up_vs_dn": 0.94
+  "rs_3m": 0.13,
+  "fetched_at": "2026-11-27T17:43:42.967109",
+  "vol_ratio_5d_vs_50d": 0.94,
+  "vol_quality_up_vs_dn": 1.11
 }
