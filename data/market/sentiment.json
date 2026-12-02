@@ -1,4 +1,4 @@
 {
-  "fetched_at": "2026-11-30T20:38:42.938936",
+  "fetched_at": "2026-12-02T04:58:40.459371",
   "error": "module 'akshare' has no attribute 'stock_limit_up_down_em'。可用 ak.search(\"关键词\") 查找接口"
 }

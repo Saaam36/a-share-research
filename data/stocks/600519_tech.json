@@ -1,13 +1,13 @@
 {
   "ticker": "600519.SS",
   "code": "600519",
-  "close": 1465.5,
+  "close": 1481.06,
   "high_52w": 1555.0,
   "low_52w": 1168.63,
-  "pct_from_52w_high": -5.8,
-  "pct_from_52w_low": 25.4,
+  "pct_from_52w_high": -4.8,
+  "pct_from_52w_low": 26.7,
   "pivot_high_60d": 1490.0,
-  "pct_from_pivot": -1.6,
+  "pct_from_pivot": -0.6,
   "stage2_confirmed": false,
   "minervini_score": 5,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": true
   },
-  "rs_3m": 22.0,
-  "fetched_at": "2026-11-30T20:39:21.788833",
-  "vol_ratio_5d_vs_50d": 1.09,
-  "vol_quality_up_vs_dn": 1.1
+  "rs_3m": 24.76,
+  "fetched_at": "2026-12-02T04:59:31.907548",
+  "vol_ratio_5d_vs_50d": 1.05,
+  "vol_quality_up_vs_dn": 1.11
 }

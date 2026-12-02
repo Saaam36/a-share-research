@@ -1,13 +1,13 @@
 {
   "ticker": "300750.SZ",
   "code": "300750",
-  "close": 218.8,
+  "close": 220.0,
   "high_52w": 460.0,
   "low_52w": 204.22,
-  "pct_from_52w_high": -52.4,
-  "pct_from_52w_low": 7.1,
-  "pivot_high_60d": 367.33,
-  "pct_from_pivot": -40.4,
+  "pct_from_52w_high": -52.2,
+  "pct_from_52w_low": 7.7,
+  "pivot_high_60d": 363.56,
+  "pct_from_pivot": -39.5,
   "stage2_confirmed": false,
   "minervini_score": 0,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -32.31,
-  "fetched_at": "2026-11-30T20:39:21.760572",
-  "vol_ratio_5d_vs_50d": 1.36,
-  "vol_quality_up_vs_dn": 1.21
+  "rs_3m": -30.88,
+  "fetched_at": "2026-12-02T04:59:31.868465",
+  "vol_ratio_5d_vs_50d": 1.37,
+  "vol_quality_up_vs_dn": 1.13
 }
