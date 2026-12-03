@@ -1,13 +1,13 @@
 {
   "ticker": "300059.SZ",
   "code": "300059",
-  "close": 18.51,
+  "close": 18.44,
   "high_52w": 25.11,
   "low_52w": 17.28,
-  "pct_from_52w_high": -26.3,
-  "pct_from_52w_low": 7.1,
-  "pivot_high_60d": 19.65,
-  "pct_from_pivot": -5.8,
+  "pct_from_52w_high": -26.6,
+  "pct_from_52w_low": 6.7,
+  "pivot_high_60d": 19.5,
+  "pct_from_pivot": -5.4,
   "stage2_confirmed": false,
   "minervini_score": 1,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 6.69,
-  "fetched_at": "2026-12-02T04:59:31.903965",
-  "vol_ratio_5d_vs_50d": 1.42,
-  "vol_quality_up_vs_dn": 1.24
+  "rs_3m": 6.87,
+  "fetched_at": "2026-12-03T09:26:46.422704",
+  "vol_ratio_5d_vs_50d": 1.43,
+  "vol_quality_up_vs_dn": 1.44
 }
