@@ -1,13 +1,13 @@
 {
   "ticker": "002594.SZ",
   "code": "002594",
-  "close": 72.2,
+  "close": 73.63,
   "high_52w": 107.63,
   "low_52w": 72.2,
-  "pct_from_52w_high": -32.9,
-  "pct_from_52w_low": 0.0,
-  "pivot_high_60d": 88.55,
-  "pct_from_pivot": -18.5,
+  "pct_from_52w_high": -31.6,
+  "pct_from_52w_low": 2.0,
+  "pivot_high_60d": 87.34,
+  "pct_from_pivot": -15.7,
   "stage2_confirmed": false,
   "minervini_score": 0,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -4.75,
-  "fetched_at": "2026-12-04T16:26:16.483344",
-  "vol_ratio_5d_vs_50d": 1.36,
-  "vol_quality_up_vs_dn": 0.94
+  "rs_3m": -3.61,
+  "fetched_at": "2026-12-07T21:05:45.689839",
+  "vol_ratio_5d_vs_50d": 1.29,
+  "vol_quality_up_vs_dn": 0.89
 }

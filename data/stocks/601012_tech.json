@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 2.54,
-  "fetched_at": "2026-12-04T16:26:16.490932",
-  "vol_ratio_5d_vs_50d": 0.89,
-  "vol_quality_up_vs_dn": 1.36
+  "rs_3m": 2.53,
+  "fetched_at": "2026-12-07T21:05:45.704639",
+  "vol_ratio_5d_vs_50d": 0.72,
+  "vol_quality_up_vs_dn": 1.49
 }

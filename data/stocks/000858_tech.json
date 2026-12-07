@@ -1,13 +1,13 @@
 {
   "ticker": "000858.SZ",
   "code": "000858",
-  "close": 74.46,
-  "high_52w": 119.68,
+  "close": 76.84,
+  "high_52w": 118.52,
   "low_52w": 68.77,
-  "pct_from_52w_high": -37.8,
-  "pct_from_52w_low": 8.3,
-  "pivot_high_60d": 76.5,
-  "pct_from_pivot": -2.7,
+  "pct_from_52w_high": -35.2,
+  "pct_from_52w_low": 11.7,
+  "pivot_high_60d": 76.89,
+  "pct_from_pivot": -0.1,
   "stage2_confirmed": false,
   "minervini_score": 1,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 17.87,
-  "fetched_at": "2026-12-04T16:26:16.493454",
-  "vol_ratio_5d_vs_50d": 1.04,
-  "vol_quality_up_vs_dn": 1.51
+  "rs_3m": 20.36,
+  "fetched_at": "2026-12-07T21:05:45.710980",
+  "vol_ratio_5d_vs_50d": 1.24,
+  "vol_quality_up_vs_dn": 1.74
 }

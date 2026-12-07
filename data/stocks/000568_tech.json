@@ -1,17 +1,17 @@
 {
   "ticker": "000568.SZ",
   "code": "000568",
-  "close": 84.84,
+  "close": 88.1,
   "high_52w": 135.88,
   "low_52w": 68.0,
-  "pct_from_52w_high": -37.6,
-  "pct_from_52w_low": 24.8,
-  "pivot_high_60d": 85.19,
-  "pct_from_pivot": -0.4,
+  "pct_from_52w_high": -35.2,
+  "pct_from_52w_low": 29.6,
+  "pivot_high_60d": 88.72,
+  "pct_from_pivot": -0.7,
   "stage2_confirmed": false,
-  "minervini_score": 1,
+  "minervini_score": 2,
   "minervini_criteria": {
-    "c1_price_above_ma150_ma200": false,
+    "c1_price_above_ma150_ma200": true,
     "c2_ma150_above_ma200": false,
     "c3_ma200_trending_up": false,
     "c4_ma50_above_ma150_ma200": false,
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 23.57,
-  "fetched_at": "2026-12-04T16:26:16.496014",
-  "vol_ratio_5d_vs_50d": 1.12,
-  "vol_quality_up_vs_dn": 1.51
+  "rs_3m": 25.36,
+  "fetched_at": "2026-12-07T21:05:45.715300",
+  "vol_ratio_5d_vs_50d": 1.33,
+  "vol_quality_up_vs_dn": 1.69
 }
