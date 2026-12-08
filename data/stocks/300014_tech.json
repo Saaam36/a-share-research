@@ -1,13 +1,13 @@
 {
   "ticker": "300014.SZ",
   "code": "300014",
-  "close": 40.7,
+  "close": 41.01,
   "high_52w": 75.54,
   "low_52w": 40.7,
-  "pct_from_52w_high": -46.1,
-  "pct_from_52w_low": 0.0,
+  "pct_from_52w_high": -45.7,
+  "pct_from_52w_low": 0.8,
   "pivot_high_60d": 54.5,
-  "pct_from_pivot": -25.3,
+  "pct_from_pivot": -24.8,
   "stage2_confirmed": false,
   "minervini_score": 0,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -9.09,
-  "fetched_at": "2026-12-07T21:05:45.698658",
-  "vol_ratio_5d_vs_50d": 1.04,
-  "vol_quality_up_vs_dn": 0.89
+  "rs_3m": -7.92,
+  "fetched_at": "2026-12-08T19:48:46.941602",
+  "vol_ratio_5d_vs_50d": 0.98,
+  "vol_quality_up_vs_dn": 0.77
 }
