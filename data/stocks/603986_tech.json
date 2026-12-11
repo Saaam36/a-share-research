@@ -1,13 +1,13 @@
 {
   "ticker": "603986.SS",
   "code": "603986",
-  "close": 222.38,
+  "close": 227.06,
   "high_52w": 840.0,
-  "low_52w": 196.5,
-  "pct_from_52w_high": -73.5,
-  "pct_from_52w_low": 13.2,
+  "low_52w": 197.58,
+  "pct_from_52w_high": -73.0,
+  "pct_from_52w_low": 14.9,
   "pivot_high_60d": 413.43,
-  "pct_from_pivot": -46.2,
+  "pct_from_pivot": -45.1,
   "stage2_confirmed": false,
   "minervini_score": 1,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -29.74,
-  "fetched_at": "2026-12-09T22:49:08.897662",
-  "vol_ratio_5d_vs_50d": 1.04,
-  "vol_quality_up_vs_dn": 1.33
+  "rs_3m": -27.27,
+  "fetched_at": "2026-12-11T00:39:04.021738",
+  "vol_ratio_5d_vs_50d": 1.07,
+  "vol_quality_up_vs_dn": 1.19
 }

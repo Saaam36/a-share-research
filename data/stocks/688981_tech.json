@@ -1,15 +1,15 @@
 {
   "ticker": "688981.SS",
   "code": "688981",
-  "close": 130.5,
+  "close": 127.0,
   "high_52w": 173.0,
   "low_52w": 91.78,
-  "pct_from_52w_high": -24.6,
-  "pct_from_52w_low": 42.2,
+  "pct_from_52w_high": -26.6,
+  "pct_from_52w_low": 38.4,
   "pivot_high_60d": 139.98,
-  "pct_from_pivot": -6.8,
+  "pct_from_pivot": -9.3,
   "stage2_confirmed": true,
-  "minervini_score": 6,
+  "minervini_score": 5,
   "minervini_criteria": {
     "c1_price_above_ma150_ma200": true,
     "c2_ma150_above_ma200": true,
@@ -17,10 +17,10 @@
     "c4_ma50_above_ma150_ma200": false,
     "c5_price_above_ma50": true,
     "c6_price_30pct_above_52w_low": true,
-    "c7_price_within_25pct_52w_high": true
+    "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 17.58,
-  "fetched_at": "2026-12-09T22:49:08.887299",
-  "vol_ratio_5d_vs_50d": 0.96,
-  "vol_quality_up_vs_dn": 1.31
+  "rs_3m": 16.51,
+  "fetched_at": "2026-12-11T00:39:04.006918",
+  "vol_ratio_5d_vs_50d": 1.03,
+  "vol_quality_up_vs_dn": 1.27
 }

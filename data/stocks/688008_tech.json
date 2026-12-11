@@ -1,13 +1,13 @@
 {
   "ticker": "688008.SS",
   "code": "688008",
-  "close": 145.9,
+  "close": 147.4,
   "high_52w": 315.89,
   "low_52w": 113.57,
-  "pct_from_52w_high": -53.8,
-  "pct_from_52w_low": 28.5,
+  "pct_from_52w_high": -53.3,
+  "pct_from_52w_low": 29.8,
   "pivot_high_60d": 233.19,
-  "pct_from_pivot": -37.4,
+  "pct_from_pivot": -36.8,
   "stage2_confirmed": false,
   "minervini_score": 1,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -10.99,
-  "fetched_at": "2026-12-09T22:49:08.895218",
-  "vol_ratio_5d_vs_50d": 0.84,
-  "vol_quality_up_vs_dn": 1.24
+  "rs_3m": -9.79,
+  "fetched_at": "2026-12-11T00:39:04.018326",
+  "vol_ratio_5d_vs_50d": 0.89,
+  "vol_quality_up_vs_dn": 1.13
 }

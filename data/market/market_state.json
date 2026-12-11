@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-11",
   "market_status": "CASH_PRIORITY",
   "csi300_stage2": false,
   "csi300_detail": {
-    "price": 3995.85,
-    "ma50": 4102.83,
-    "ma200": 4556.28,
-    "ma200_slope": -3.5214,
+    "price": 4016.95,
+    "ma50": 4092.82,
+    "ma200": 4552.74,
+    "ma200_slope": -3.488,
     "c1_price_above_mas": false,
     "c2_ma50_above_ma200": false,
     "c3_ma200_up": false
@@ -16,5 +16,5 @@
   "north_note": "no valid data (East Money returns NaN for overseas IPs)",
   "limit_up_count": null,
   "limit_down_count": null,
-  "fetched_at": "2026-12-09T22:49:09.185643"
+  "fetched_at": "2026-12-11T00:39:04.466352"
 }
