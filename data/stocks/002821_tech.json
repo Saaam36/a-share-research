@@ -1,13 +1,13 @@
 {
   "ticker": "002821.SZ",
   "code": "002821",
-  "close": 141.0,
+  "close": 141.55,
   "high_52w": 195.75,
   "low_52w": 90.46,
-  "pct_from_52w_high": -28.0,
-  "pct_from_52w_low": 55.9,
+  "pct_from_52w_high": -27.7,
+  "pct_from_52w_low": 56.5,
   "pivot_high_60d": 194.32,
-  "pct_from_pivot": -27.4,
+  "pct_from_pivot": -27.2,
   "stage2_confirmed": false,
   "minervini_score": 3,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": true,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -2.57,
-  "fetched_at": "2026-12-12T00:51:20.862852",
-  "vol_ratio_5d_vs_50d": 0.65,
-  "vol_quality_up_vs_dn": 0.88
+  "rs_3m": -6.5,
+  "fetched_at": "2026-12-15T04:05:54.340398",
+  "vol_ratio_5d_vs_50d": 0.61,
+  "vol_quality_up_vs_dn": 0.73
 }
