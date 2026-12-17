@@ -1,13 +1,13 @@
 {
   "ticker": "601888.SS",
   "code": "601888",
-  "close": 52.0,
+  "close": 51.64,
   "high_52w": 97.1,
   "low_52w": 48.19,
-  "pct_from_52w_high": -46.4,
-  "pct_from_52w_low": 7.9,
+  "pct_from_52w_high": -46.8,
+  "pct_from_52w_low": 7.2,
   "pivot_high_60d": 55.99,
-  "pct_from_pivot": -7.1,
+  "pct_from_pivot": -7.8,
   "stage2_confirmed": false,
   "minervini_score": 1,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 11.06,
-  "fetched_at": "2026-12-16T18:23:43.417459",
-  "vol_ratio_5d_vs_50d": 1.9,
-  "vol_quality_up_vs_dn": 1.42
+  "rs_3m": 11.42,
+  "fetched_at": "2026-12-17T14:40:27.592276",
+  "vol_ratio_5d_vs_50d": 1.55,
+  "vol_quality_up_vs_dn": 1.33
 }
