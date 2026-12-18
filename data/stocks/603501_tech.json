@@ -1,26 +1,26 @@
 {
   "ticker": "603501.SS",
   "code": "603501",
-  "close": 82.43,
+  "close": 80.08,
   "high_52w": 133.55,
   "low_52w": 71.53,
-  "pct_from_52w_high": -38.3,
-  "pct_from_52w_low": 15.2,
+  "pct_from_52w_high": -40.0,
+  "pct_from_52w_low": 12.0,
   "pivot_high_60d": 90.54,
-  "pct_from_pivot": -9.0,
+  "pct_from_pivot": -11.6,
   "stage2_confirmed": false,
-  "minervini_score": 1,
+  "minervini_score": 0,
   "minervini_criteria": {
     "c1_price_above_ma150_ma200": false,
     "c2_ma150_above_ma200": false,
     "c3_ma200_trending_up": false,
     "c4_ma50_above_ma150_ma200": false,
-    "c5_price_above_ma50": true,
+    "c5_price_above_ma50": false,
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 18.7,
-  "fetched_at": "2026-12-17T14:40:27.544079",
-  "vol_ratio_5d_vs_50d": 1.2,
-  "vol_quality_up_vs_dn": 1.31
+  "rs_3m": 13.71,
+  "fetched_at": "2026-12-18T14:23:18.431322",
+  "vol_ratio_5d_vs_50d": 1.18,
+  "vol_quality_up_vs_dn": 1.18
 }
