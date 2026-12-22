@@ -1,13 +1,13 @@
 {
   "ticker": "300496.SZ",
   "code": "300496",
-  "close": 54.43,
+  "close": 53.98,
   "high_52w": 85.01,
   "low_52w": 47.22,
-  "pct_from_52w_high": -36.0,
-  "pct_from_52w_low": 15.3,
+  "pct_from_52w_high": -36.5,
+  "pct_from_52w_low": 14.3,
   "pivot_high_60d": 59.68,
-  "pct_from_pivot": -8.8,
+  "pct_from_pivot": -9.6,
   "stage2_confirmed": false,
   "minervini_score": 1,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": 10.54,
-  "fetched_at": "2026-12-21T17:12:36.175347",
-  "vol_ratio_5d_vs_50d": 0.91,
-  "vol_quality_up_vs_dn": 0.99
+  "rs_3m": 10.75,
+  "fetched_at": "2026-12-22T15:22:49.597402",
+  "vol_ratio_5d_vs_50d": 0.94,
+  "vol_quality_up_vs_dn": 1.02
 }
