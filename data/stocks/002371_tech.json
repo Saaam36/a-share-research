@@ -1,13 +1,13 @@
 {
   "ticker": "002371.SZ",
   "code": "002371",
-  "close": 527.98,
+  "close": 515.0,
   "high_52w": 935.36,
   "low_52w": 424.08,
-  "pct_from_52w_high": -43.6,
-  "pct_from_52w_low": 24.5,
-  "pivot_high_60d": 690.0,
-  "pct_from_pivot": -23.5,
+  "pct_from_52w_high": -44.9,
+  "pct_from_52w_low": 21.4,
+  "pivot_high_60d": 677.0,
+  "pct_from_pivot": -23.9,
   "stage2_confirmed": false,
   "minervini_score": 2,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -8.66,
-  "fetched_at": "2026-12-22T15:22:49.578956",
-  "vol_ratio_5d_vs_50d": 0.88,
-  "vol_quality_up_vs_dn": 1.42
+  "rs_3m": -10.72,
+  "fetched_at": "2026-12-23T15:14:09.927728",
+  "vol_ratio_5d_vs_50d": 0.79,
+  "vol_quality_up_vs_dn": 1.41
 }
