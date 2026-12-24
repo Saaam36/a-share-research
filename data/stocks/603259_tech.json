@@ -1,13 +1,13 @@
 {
   "ticker": "603259.SS",
   "code": "603259",
-  "close": 155.5,
+  "close": 156.86,
   "high_52w": 167.96,
   "low_52w": 87.79,
-  "pct_from_52w_high": -7.4,
-  "pct_from_52w_low": 77.1,
-  "pivot_high_60d": 170.33,
-  "pct_from_pivot": -8.7,
+  "pct_from_52w_high": -6.6,
+  "pct_from_52w_low": 78.7,
+  "pivot_high_60d": 170.0,
+  "pct_from_pivot": -7.7,
   "stage2_confirmed": true,
   "minervini_score": 7,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": true,
     "c7_price_within_25pct_52w_high": true
   },
-  "rs_3m": 8.79,
-  "fetched_at": "2026-12-23T15:14:09.957624",
-  "vol_ratio_5d_vs_50d": 0.6,
-  "vol_quality_up_vs_dn": 1.09
+  "rs_3m": 10.86,
+  "fetched_at": "2026-12-24T15:08:39.792832",
+  "vol_ratio_5d_vs_50d": 0.62,
+  "vol_quality_up_vs_dn": 1.18
 }
