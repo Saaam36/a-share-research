@@ -1,13 +1,13 @@
 {
   "ticker": "603288.SS",
   "code": "603288",
-  "close": 34.73,
+  "close": 34.57,
   "high_52w": 42.22,
   "low_52w": 32.44,
-  "pct_from_52w_high": -17.7,
-  "pct_from_52w_low": 7.1,
+  "pct_from_52w_high": -18.1,
+  "pct_from_52w_low": 6.6,
   "pivot_high_60d": 37.58,
-  "pct_from_pivot": -7.6,
+  "pct_from_pivot": -8.0,
   "stage2_confirmed": false,
   "minervini_score": 1,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": true
   },
-  "rs_3m": 15.47,
-  "fetched_at": "2026-12-28T18:10:24.858505",
-  "vol_ratio_5d_vs_50d": 0.75,
-  "vol_quality_up_vs_dn": 0.84
+  "rs_3m": 14.27,
+  "fetched_at": "2026-12-29T16:03:22.411805",
+  "vol_ratio_5d_vs_50d": 0.69,
+  "vol_quality_up_vs_dn": 0.87
 }

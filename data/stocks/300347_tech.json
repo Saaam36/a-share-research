@@ -1,13 +1,13 @@
 {
   "ticker": "300347.SZ",
   "code": "300347",
-  "close": 41.67,
+  "close": 41.39,
   "high_52w": 66.6,
   "low_52w": 36.17,
-  "pct_from_52w_high": -37.4,
-  "pct_from_52w_low": 15.2,
+  "pct_from_52w_high": -37.9,
+  "pct_from_52w_low": 14.4,
   "pivot_high_60d": 59.66,
-  "pct_from_pivot": -30.2,
+  "pct_from_pivot": -30.6,
   "stage2_confirmed": false,
   "minervini_score": 0,
   "minervini_criteria": {
@@ -19,8 +19,8 @@
     "c6_price_30pct_above_52w_low": false,
     "c7_price_within_25pct_52w_high": false
   },
-  "rs_3m": -13.77,
-  "fetched_at": "2026-12-28T18:10:24.840379",
-  "vol_ratio_5d_vs_50d": 1.28,
-  "vol_quality_up_vs_dn": 1.1
+  "rs_3m": -15.85,
+  "fetched_at": "2026-12-29T16:03:22.392717",
+  "vol_ratio_5d_vs_50d": 1.26,
+  "vol_quality_up_vs_dn": 1.0
 }
